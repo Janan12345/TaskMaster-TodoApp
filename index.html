@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster // Abdullah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>TaskMaster</h1>
+            <p class="subtitle">Stay focused, build consistently</p>
+        </header>
+
+        <form id="todo-form">
+            <input  
+                type="text" 
+                id="todo-input" 
+                placeholder="What is your next mission?" 
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="add-btn">Add Task</button>
+        </form>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="todo-list">
+            <!-- List will get injected here -->
+            <!--        <li class="todo-item ">
+            <div class="todo-left">
+                <input type="checkbox" class="todo-checkbox">
+                <span class="todo-text">Task</span>
+            </div>
+            <button class="delete-btn">&times;</button>
+
+            </li> -->
+        </ul>
+
+        <footer class="stats-footer">
+            <span id="items-left">0 tasks pending</span>
+            <button id="clear-completed-btn">Clear Completed</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!--        <li class="todo-item ">
+            <div class="todo-left">
+                <input type="checkbox" class="todo-checkbox">
+                <span class="todo-text">Task</span>
+            </div>
+            <button class="delete-btn">&times;</button>
+
+            </li> -->
